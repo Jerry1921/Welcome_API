@@ -1,0 +1,15 @@
+package com.example.first_springboot;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+//2
+
+@SpringBootApplication
+public class FirstSpringbootApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(FirstSpringbootApplication.class, args);
+	}
+
+}
